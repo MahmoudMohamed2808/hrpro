@@ -1,4 +1,4 @@
-/.phpunit.cache
+﻿/.phpunit.cache
 /node_modules
 /public/build
 /public/fonts-manifest.dev.json
@@ -37,15 +37,6 @@ yarn-error.log
 /boost.json
 /opencode.json
 /opencode.jsonc
-.env
-.env.*
-!.env.example
-!.env.*.example
-/vendor/
-/node_modules/
-*.key
-*.pem
-.env
 .env.*
 !.env.example
 !.env.*.example
